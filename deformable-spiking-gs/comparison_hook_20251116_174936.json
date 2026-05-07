@@ -1,0 +1,44 @@
+{
+  "original_deformable": {
+    "success": true,
+    "metrics": {
+      "num_gaussians": 21250,
+      "ply_size_mb": 5.027322769165039,
+      "chamfer_distance": 68.22041869163513
+    },
+    "time": {
+      "total_time_seconds": 193.26,
+      "avg_iter_time_ms": 8.12,
+      "avg_speed_its_per_sec": 123.1,
+      "total_iterations": 20000
+    }
+  },
+  "spiking_gs": {
+    "success": true,
+    "metrics": {
+      "num_gaussians": 31792,
+      "ply_size_mb": 7.520624160766602,
+      "chamfer_distance": 69.54785585403442
+    },
+    "time": {
+      "total_time_seconds": 237.31,
+      "avg_iter_time_ms": 10.65,
+      "avg_speed_its_per_sec": 93.86,
+      "total_iterations": 20000
+    }
+  },
+  "modified_combined": {
+    "success": true,
+    "metrics": {
+      "num_gaussians": 8367,
+      "ply_size_mb": 1.9803476333618164,
+      "chamfer_distance": 68.65524649620056
+    },
+    "time": {
+      "total_time_seconds": 154.57,
+      "avg_iter_time_ms": 6.01,
+      "avg_speed_its_per_sec": 166.36,
+      "total_iterations": 20000
+    }
+  }
+}

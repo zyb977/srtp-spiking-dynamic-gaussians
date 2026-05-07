@@ -1,0 +1,35 @@
+{
+  "original_deformable": {
+    "success": false,
+    "metrics": {},
+    "time": {}
+  },
+  "spiking_gs": {
+    "success": true,
+    "metrics": {
+      "num_gaussians": 13400,
+      "ply_size_mb": 3.1707096099853516,
+      "chamfer_distance": 71.01182341575623
+    },
+    "time": {
+      "total_time_seconds": 19.22,
+      "avg_iter_time_ms": 14.7,
+      "avg_speed_its_per_sec": 68.04,
+      "total_iterations": 1000
+    }
+  },
+  "modified_combined": {
+    "success": true,
+    "metrics": {
+      "num_gaussians": 1066,
+      "ply_size_mb": 0.25357913970947266,
+      "chamfer_distance": 73.4258234500885
+    },
+    "time": {
+      "total_time_seconds": 13.29,
+      "avg_iter_time_ms": 6.34,
+      "avg_speed_its_per_sec": 157.66,
+      "total_iterations": 1000
+    }
+  }
+}

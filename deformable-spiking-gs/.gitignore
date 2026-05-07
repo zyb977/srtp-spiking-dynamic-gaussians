@@ -1,0 +1,41 @@
+*.pyc
+.vscode
+output
+build
+diff_rasterization/diff_rast.egg-info
+diff_rasterization/dist
+tensorboard_3d
+screenshots
+.idea
+
+# 数据集（太大，不应上传）
+data/
+
+# 大文件
+*.pdf
+*.gif
+*.jpg
+*.png
+!assets/pipeline.png
+!assets/teaser.png
+
+# 临时文件
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 日志文件
+*.log
+*.out
+
+# 检查点文件（训练模型）
+*.pth
+*.pkl
+*.ckpt
+*.ply
+!**/input.ply
+
+# 结果JSON文件（可选，如果不想上传实验结果）
+# comparison_*.json
+# evaluation_*.json

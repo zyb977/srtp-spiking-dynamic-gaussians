@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Data and outputs
+data/
+demo/
+output/
+outputs/
+logs/
+weights/
+checkpoints/
+
+# Models and large generated artifacts
+*.pt
+*.pth
+*.ckpt
+*.ply
+*.npz
+*.npy
+*.mp4
+*.mov
+*.gif
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.part
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.so
+*.o
+*.a
+*.ninja_log
+*.ninja_deps
+
+# Logs
+*.log
+nohup.out
